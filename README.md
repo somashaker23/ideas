@@ -1,0 +1,2 @@
+# ideas
+random thoughts 
